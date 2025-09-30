@@ -21,11 +21,13 @@ Users can add, update, delete, filter, and save tasks.
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone <your-github-repo-link>
- 
- 2. cd TaskForge
- 3. python taskforge.py
+   git clone https://github.com/KONCHADANAVANEETH/TaskForge
+   ```
+2. Navigate to the project folder:
+   cd TaskForge
 
+3. Run the program:
+   python taskforge.py
 
 
 ## Google Colab Link
